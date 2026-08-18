@@ -1,6 +1,6 @@
 # Cas 1 — Créer un nouveau projet
 
-← [Retour au sommaire](05 Routine Projet.md)
+← [Retour au sommaire](https://github.com/Mastocodeur/learn-basics-repo/wiki/05-Routine-d'un-projet)
 
 ---
 
