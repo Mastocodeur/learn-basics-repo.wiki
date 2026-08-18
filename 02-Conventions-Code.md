@@ -1,6 +1,6 @@
 # Conventions de code Python
 
-Passons renvue les conventions de code Python. 
+Passons en revue les conventions de code Python. 
 
 Ce guide présente les conventions de nommage, de style et de formatage à respecter dans les projets Python, en s'appuyant sur le standard [PEP 8](https://peps.python.org/pep-0008/).
 
