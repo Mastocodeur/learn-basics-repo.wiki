@@ -1,1 +1,1 @@
-Welcome to the learn-basics-repo wiki!
+Wiki permettant de poser les fondements.
