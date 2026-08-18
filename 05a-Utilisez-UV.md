@@ -1,6 +1,6 @@
 # La base : `uv`
 
-← [Retour au sommaire](05 Routine d'un projet.md)
+← [Retour au sommaire](#05 Routine d'un projet.md)
 
 ---
 
