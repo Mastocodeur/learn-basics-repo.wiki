@@ -29,7 +29,6 @@ Guide opérationnel pour démarrer ou rejoindre un projet. Découpé en sous-par
 - **05a — La base : `uv`** — Comprendre `uv`, les environnements virtuels, les commandes essentielles et le workflow quotidien.
 - **05b — Créer un nouveau projet** — Générer un projet from scratch avec le Cookiecutter Data Science, initialiser Git et configurer l'environnement.
 - **05c — Rejoindre un projet existant** — Cloner un dépôt, créer une branche et installer l'environnement selon ce qu'on trouve (`pyproject.toml`, `requirements.txt` ou rien).
-- **05d — Exercice pratique : outils qualité** — Un code volontairement mauvais pour découvrir pre-commit, Ruff, pytest et interrogate en conditions réelles.
 
 ### 06 — Pre-commit : maîtriser ses hooks
 
