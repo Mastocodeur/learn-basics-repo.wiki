@@ -10,7 +10,9 @@ Ce fichier a pour but de guider la configuration de ton pc et de t'aider à inst
 - [Installation de git](#installation-de-git)
 - [Installation UV](#installation-uv)
 - [Installation de MSYS2](#installation-de-msys2)
+- [Installation de Make](#installation-de-make)
 - [Installation de Node JS](#installation-de-node-js)
+- [Installation de Docker](#installation-de-docker)
 - [Configuration de Git et SSH](#configuration-de-git-et-ssh)
 - [Installation Divers](#installation-divers)
 - [Redémarrer votre PC](#redemarrer-votre-pc)
@@ -135,11 +137,59 @@ ___
 MSYS2 : https://www.msys2.org/
 
 Suivre le guide
+___
+## Installation de Make
+
+On installe `make` via MSYS2. Ouvrir le terminal **MSYS2** (menu Démarrer -> MSYS2 MSYS) puis lancer :
+
+```
+pacman -S make
+```
+
+Ensuite, ajouter le dossier des outils MSYS2 au PATH : `Démarrer -> Modifier les variables d’environnement système -> Variables d’environnement`, puis dans `Variables utilisateur`, sélectionner `Path -> Modifier`, cliquer sur `Nouveau` et ajouter :
+
+```
+C:\msys64\usr\bin
+```
+
+(**Etape pouvant nécessiter les droits administrateur ou l’aide de l’équipe IT**)
+
+On valide tout, on ferme tout, on relance un CMD et on teste avec :
+
+```
+make --version
+```
 
 ___
 ## Installation de Node JS
 
 Node JS : https://nodejs.org/en/download
+
+___
+## Installation de Docker
+
+Docker Desktop sous Windows a besoin de **WSL2**. On commence donc par l'installer.
+
+Dans un Windows PowerShell **lancé en administrateur** (**Etape pouvant nécessiter les droits administrateur ou l’aide de l’équipe IT**) :
+
+```
+wsl --install
+```
+
+Redémarrer le PC une fois l'installation terminée.
+
+Puis installer Docker Desktop : https://www.docker.com/products/docker-desktop/
+
+Pendant l'installation, laisser cochée l'option **Use WSL 2 instead of Hyper-V (recommended)**.
+
+Lancer Docker Desktop une première fois, puis vérifier dans le CMD :
+
+```
+docker --version
+docker run hello-world
+```
+
+La seconde commande doit afficher un message `Hello from Docker!`.
 
 ___
 ## Configuration de Git et SSH
@@ -211,6 +261,7 @@ Installation de toute les autres applications qui peuvent être utiles :
 * Postman (Pour tester vos requêtes HTTP) : https://www.postman.com/downloads/
 * OBS Studio (vivement conseillé pour vos futures démonstrations) : https://obsproject.com/fr/download
 * Microsoft PowerToys (via Microsoft Store)
+* Claude Desktop
 * etc.
 
 ___
